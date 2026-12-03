@@ -38,7 +38,7 @@ export default function Navbar() {
           href="#contact"
           className="hidden items-center gap-2 bg-stone-900 px-6 py-3 text-sm font-medium text-white transition hover:bg-[#a58b6c] md:flex"
         >
-          Let's Talk <ArrowUpRight size={16} />
+          Let&apos;s Talk <ArrowUpRight size={16} />
         </a>
 
         <button
@@ -69,7 +69,7 @@ export default function Navbar() {
             onClick={() => setIsOpen(false)}
             className="mt-5 block bg-stone-900 px-5 py-3 text-center text-sm text-white"
           >
-            Let's Talk
+            Let&apos;s Talk
           </a>
         </div>
       )}

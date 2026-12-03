@@ -1,5 +1,6 @@
 
 import { ArrowUpRight, Check } from "lucide-react";
+import Image from "next/image";
 
 const services = [
   {
@@ -158,12 +159,15 @@ export default function Sections() {
             {projects.map((project) => (
               <div key={project.name} className="group">
                 <div className="overflow-hidden">
-                  <img
+                <Image
                     src={project.image}
                     alt={project.name}
-                    loading="lazy"
+                    width={900}
+                    height={600}
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="h-[300px] w-full object-cover transition duration-700 group-hover:scale-105 sm:h-[350px]"
-                  />
+                />
+                  
                 </div>
 
                 <div className="mt-5 flex items-start justify-between gap-3">
@@ -187,7 +191,7 @@ export default function Sections() {
       <section id="contact" className="bg-[#292722] px-6 py-24 text-center text-white lg:px-10">
         <div className="mx-auto max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#c6a987]">
-            Let's create something beautiful
+            Let&apos;s create something beautiful
           </p>
 
           <h2 className="mt-6 font-serif text-4xl leading-tight sm:text-6xl">
@@ -198,7 +202,7 @@ export default function Sections() {
           </h2>
 
           <p className="mx-auto mt-6 max-w-lg text-sm leading-7 text-stone-300">
-            Have a project in mind? Let's talk about how we
+            Have a project in mind? Let&apos;s talk about how we
             can transform your space.
           </p>
 

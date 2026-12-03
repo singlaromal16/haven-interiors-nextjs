@@ -1,5 +1,6 @@
 
 import { ArrowDown, ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -66,16 +67,15 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className="relative">
-            <div
-              className="min-h-[380px] bg-cover bg-center sm:min-h-[520px] lg:min-h-[600px]"
-              style={{
-                backgroundImage:
-                  "url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=85')",
-              }}
-              role="img"
-              aria-label="Elegant contemporary living room interior"
-            />
+          <div className="relative min-h-[380px] sm:min-h-[520px] lg:min-h-[600px]">
+          <Image
+    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=85"
+    alt="Elegant contemporary living room"
+    fill
+    priority
+    sizes="(max-width: 1024px) 100vw, 50vw"
+    className="object-cover"
+  />
 
             <div className="absolute -bottom-5 left-4 bg-white px-6 py-5 shadow-lg sm:-left-8 sm:px-8">
               <p className="font-serif text-lg italic text-stone-900">
