@@ -3,6 +3,7 @@
 A modern, responsive landing page for an interior design studio, built with **Next.js, React, TypeScript, and Tailwind CSS**. Features an elegant UI with premium typography, beautiful interior imagery, and a clean user experience.
 
 ### App Link
+https://haveninteriors.vercel.app/
 
 ### Features
 - Fully responsive design (mobile, tablet, laptop and desktop).
