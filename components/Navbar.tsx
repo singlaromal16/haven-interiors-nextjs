@@ -19,7 +19,7 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
 
         <a href="#home" className="text-2xl font-bold tracking-tight text-stone-900">
-          haven<span className="text-[#a58b6c]">.</span>
+          Haven
         </a>
 
         <div className="hidden items-center gap-9 md:flex">

@@ -124,11 +124,6 @@ export default function Sections() {
                 <p className="mt-4 text-sm leading-7 text-stone-500">
                   {service.description}
                 </p>
-
-                <ArrowUpRight
-                  className="mt-8 text-stone-500 transition group-hover:translate-x-1 group-hover:text-[#a58b6c]"
-                  size={22}
-                />
               </div>
             ))}
           </div>
@@ -220,7 +215,7 @@ export default function Sections() {
       <footer className="bg-[#292722] px-6 pb-8 text-white lg:px-10">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-5 border-t border-white/15 pt-7 sm:flex-row sm:items-center">
           <a href="#home" className="font-serif text-2xl">
-            haven<span className="text-[#c6a987]">.</span>
+            Haven
           </a>
 
           <p className="text-xs text-stone-400">
